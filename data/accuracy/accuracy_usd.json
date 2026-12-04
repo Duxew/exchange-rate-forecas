@@ -1,16 +1,16 @@
 {
   "currency": "USD",
-  "n_observations": 92,
-  "overall_mae": 0.031947934047334314,
-  "overall_rmse": 0.04215229790920309,
-  "overall_mape": 0.06497135759335142,
+  "n_observations": 95,
+  "overall_mae": 0.03190788277167715,
+  "overall_rmse": 0.04184658591137869,
+  "overall_mape": 0.06482896677617712,
   "by_horizon": {
     "1-7": {
-      "mae": 0.03214323771999823,
-      "rmse": 0.04235721366810249,
-      "mape": 0.06535481815688148,
-      "n_observations": 91
+      "mae": 0.032096527271004385,
+      "rmse": 0.04204317086704717,
+      "mape": 0.0651986744406884,
+      "n_observations": 94
     }
   },
-  "last_updated": "2026-11-30"
+  "last_updated": "2026-12-04"
 }

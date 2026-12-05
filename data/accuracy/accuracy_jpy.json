@@ -1,9 +1,9 @@
 {
   "currency": "JPY",
-  "n_observations": 95,
-  "overall_mae": 0.35381981881193725,
-  "overall_rmse": 0.4768339123656116,
-  "overall_mape": 1.1509249427230652,
+  "n_observations": 96,
+  "overall_mae": 0.3520382064140369,
+  "overall_rmse": 0.47471060773210966,
+  "overall_mape": 1.1449711361324,
   "by_horizon": {
     "1-7": {
       "mae": 0.35676229326263037,
@@ -12,5 +12,5 @@
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }

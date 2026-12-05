@@ -1,9 +1,9 @@
 {
   "currency": "CNY",
-  "n_observations": 95,
-  "overall_mae": 0.009752458288132192,
-  "overall_rmse": 0.011904605345557196,
-  "overall_mape": 0.13506326478766156,
+  "n_observations": 96,
+  "overall_mae": 0.009679616772471422,
+  "overall_rmse": 0.011845788850481386,
+  "overall_mape": 0.13403536840381766,
   "by_horizon": {
     "1-7": {
       "mae": 0.009756104306721093,
@@ -12,5 +12,5 @@
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }

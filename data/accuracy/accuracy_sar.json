@@ -1,9 +1,9 @@
 {
   "currency": "SAR",
-  "n_observations": 95,
-  "overall_mae": 0.008932688076897876,
-  "overall_rmse": 0.01085990738557924,
-  "overall_mape": 0.06835913656541974,
+  "n_observations": 96,
+  "overall_mae": 0.008847495781084088,
+  "overall_rmse": 0.010803471548346976,
+  "overall_mape": 0.06770511689493651,
   "by_horizon": {
     "1-7": {
       "mae": 0.00890304718762768,
@@ -12,5 +12,5 @@
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }

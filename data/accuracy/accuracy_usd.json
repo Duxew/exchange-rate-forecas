@@ -1,9 +1,9 @@
 {
   "currency": "USD",
-  "n_observations": 95,
-  "overall_mae": 0.03190788277167715,
-  "overall_rmse": 0.04184658591137869,
-  "overall_mape": 0.06482896677617712,
+  "n_observations": 96,
+  "overall_mae": 0.03169985144436057,
+  "overall_rmse": 0.04164588821174709,
+  "overall_mape": 0.06439846448522372,
   "by_horizon": {
     "1-7": {
       "mae": 0.032096527271004385,
@@ -12,5 +12,5 @@
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }

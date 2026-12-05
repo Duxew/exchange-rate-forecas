@@ -1,9 +1,9 @@
 {
   "currency": "DKK",
-  "n_observations": 95,
-  "overall_mae": 0.051192664485133293,
-  "overall_rmse": 0.06572021510058065,
-  "overall_mape": 0.689634196964798,
+  "n_observations": 96,
+  "overall_mae": 0.050867740896746484,
+  "overall_rmse": 0.0654088849343693,
+  "overall_mape": 0.6852861319310253,
   "by_horizon": {
     "1-7": {
       "mae": 0.05167965050984275,
@@ -12,5 +12,5 @@
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }

@@ -1,9 +1,9 @@
 {
   "currency": "AED",
-  "n_observations": 95,
-  "overall_mae": 0.009103509965709964,
-  "overall_rmse": 0.012204707987821535,
-  "overall_mape": 0.06820870677102056,
+  "n_observations": 96,
+  "overall_mae": 0.009294009970108355,
+  "overall_rmse": 0.012458685918697858,
+  "overall_mape": 0.06957304221636669,
   "by_horizon": {
     "1-7": {
       "mae": 0.009160610254779713,
@@ -12,5 +12,5 @@
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }

@@ -1,9 +1,9 @@
 {
   "currency": "GBP",
-  "n_observations": 95,
-  "overall_mae": 0.4037235243321601,
-  "overall_rmse": 0.5174956192752556,
-  "overall_mape": 0.619087317526758,
+  "n_observations": 96,
+  "overall_mae": 0.40188341390806426,
+  "overall_rmse": 0.5153146806574386,
+  "overall_mape": 0.6162338985952969,
   "by_horizon": {
     "1-7": {
       "mae": 0.40423665611527093,
@@ -12,5 +12,5 @@
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-05"
 }

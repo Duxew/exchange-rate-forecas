@@ -7,5 +7,5 @@
   "changepoint_range": 0.95,
   "arima_order": null,
   "alternative_model": "arima",
-  "alternative_mape": 0.29757203640144214
+  "alternative_mape": 0.3824972446223097
 }

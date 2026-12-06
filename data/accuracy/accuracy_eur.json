@@ -2,15 +2,15 @@
   "currency": "EUR",
   "n_observations": 96,
   "overall_mae": 0.48890196420255266,
-  "overall_rmse": 0.6157251584540281,
-  "overall_mape": 0.8816883137895131,
+  "overall_rmse": 0.615725158454028,
+  "overall_mape": 0.8816883137895128,
   "by_horizon": {
     "1-7": {
       "mae": 0.4943540609160372,
       "rmse": 0.6207294984124881,
-      "mape": 0.891425187809242,
+      "mape": 0.8914251878092422,
       "n_observations": 94
     }
   },
-  "last_updated": "2026-12-05"
+  "last_updated": "2026-12-06"
 }

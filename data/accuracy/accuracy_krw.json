@@ -1,16 +1,16 @@
 {
   "currency": "KRW",
-  "n_observations": 96,
-  "overall_mae": 0.0004971908276197411,
-  "overall_rmse": 0.0006797663219078987,
-  "overall_mape": 1.4366676254242425,
+  "n_observations": 97,
+  "overall_mae": 0.0004922713345514963,
+  "overall_rmse": 0.0006762563430761344,
+  "overall_mape": 1.4223966545109084,
   "by_horizon": {
     "1-7": {
-      "mae": 0.0004999190051471484,
-      "rmse": 0.0006842331347641291,
-      "mape": 1.4434232138294252,
-      "n_observations": 94
+      "mae": 0.0004948672261455994,
+      "rmse": 0.0006806254737539101,
+      "mape": 1.4287806899662816,
+      "n_observations": 95
     }
   },
-  "last_updated": "2026-12-06"
+  "last_updated": "2026-12-07"
 }

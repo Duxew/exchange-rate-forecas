@@ -1,16 +1,16 @@
 {
   "currency": "AUD",
-  "n_observations": 97,
-  "overall_mae": 0.3378339331341538,
-  "overall_rmse": 0.43729752721452664,
-  "overall_mape": 0.9902411332267442,
+  "n_observations": 98,
+  "overall_mae": 0.33578383296289055,
+  "overall_rmse": 0.43528050494454756,
+  "overall_mape": 0.9843050683009802,
   "by_horizon": {
     "1-7": {
-      "mae": 0.34361595382654325,
-      "rmse": 0.44174245250046645,
-      "mape": 1.0070587472434267,
-      "n_observations": 95
+      "mae": 0.34146291385283295,
+      "rmse": 0.4396578413480261,
+      "mape": 1.0008238308190354,
+      "n_observations": 96
     }
   },
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-08"
 }

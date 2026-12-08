@@ -1,16 +1,16 @@
 {
   "currency": "SAR",
-  "n_observations": 97,
-  "overall_mae": 0.008975842583377334,
-  "overall_rmse": 0.01096301549330518,
-  "overall_mape": 0.06862909695914973,
+  "n_observations": 98,
+  "overall_mae": 0.008929720500458666,
+  "overall_rmse": 0.010916222059605364,
+  "overall_mape": 0.06826392798692492,
   "by_horizon": {
     "1-7": {
-      "mae": 0.009033511276216113,
-      "rmse": 0.011012101250651943,
-      "mape": 0.06903286087451045,
-      "n_observations": 95
+      "mae": 0.00898582760101957,
+      "rmse": 0.010964032284833012,
+      "mape": 0.06865587834124594,
+      "n_observations": 96
     }
   },
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-08"
 }

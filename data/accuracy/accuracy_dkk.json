@@ -1,16 +1,16 @@
 {
   "currency": "DKK",
-  "n_observations": 99,
-  "overall_mae": 0.050042062164393254,
-  "overall_rmse": 0.06462100805141235,
-  "overall_mape": 0.6742292590749187,
+  "n_observations": 100,
+  "overall_mae": 0.049607205283464725,
+  "overall_rmse": 0.0643004338645903,
+  "overall_mape": 0.6683730587740847,
   "by_horizon": {
     "1-7": {
-      "mae": 0.05081183686713905,
-      "rmse": 0.0652498971565357,
-      "mape": 0.6845469773045785,
-      "n_observations": 97
+      "mae": 0.05036025051208192,
+      "rmse": 0.06491951427462356,
+      "mape": 0.6784659798728125,
+      "n_observations": 98
     }
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-10"
 }

@@ -1,16 +1,16 @@
 {
   "currency": "AZN",
-  "n_observations": 99,
-  "overall_mae": 0.02045919258761561,
-  "overall_rmse": 0.026829877049126892,
-  "overall_mape": 0.0711563734795537,
+  "n_observations": 100,
+  "overall_mae": 0.020374800306541624,
+  "overall_rmse": 0.026722437667765456,
+  "overall_mape": 0.07084790995268794,
   "by_horizon": {
     "1-7": {
-      "mae": 0.020738968413800317,
-      "rmse": 0.02708691915065107,
-      "mape": 0.07212554150615152,
-      "n_observations": 97
+      "mae": 0.02064999898590661,
+      "rmse": 0.026975706169242986,
+      "mape": 0.07180089333560893,
+      "n_observations": 98
     }
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-10"
 }

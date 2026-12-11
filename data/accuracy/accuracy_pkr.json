@@ -1,16 +1,16 @@
 {
   "currency": "PKR",
-  "n_observations": 100,
-  "overall_mae": 0.0001369931131781854,
-  "overall_rmse": 0.00016285102683412476,
-  "overall_mape": 0.07741297117132397,
+  "n_observations": 101,
+  "overall_mae": 0.00013658037964068358,
+  "overall_rmse": 0.00016232009457165872,
+  "overall_mape": 0.07716088818692272,
   "by_horizon": {
     "1-7": {
-      "mae": 0.0001380912846397319,
-      "rmse": 0.0001640741627147158,
-      "mape": 0.07802668388546012,
-      "n_observations": 98
+      "mae": 0.0001376591204099417,
+      "rmse": 0.00016352418826103238,
+      "mape": 0.0777633091971908,
+      "n_observations": 99
     }
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

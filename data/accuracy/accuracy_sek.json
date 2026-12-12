@@ -2,8 +2,8 @@
   "currency": "SEK",
   "n_observations": 101,
   "overall_mae": 0.04342035340609841,
-  "overall_rmse": 0.05738650384403042,
-  "overall_mape": 0.8759103142807028,
+  "overall_rmse": 0.05738650384403043,
+  "overall_mape": 0.8759103142807029,
   "by_horizon": {
     "1-7": {
       "mae": 0.04385914842440342,
@@ -12,5 +12,5 @@
       "n_observations": 99
     }
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

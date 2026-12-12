@@ -3,14 +3,14 @@
   "n_observations": 101,
   "overall_mae": 0.04923100815829372,
   "overall_rmse": 0.06399175393225259,
-  "overall_mape": 0.6633081389695537,
+  "overall_mape": 0.6633081389695535,
   "by_horizon": {
     "1-7": {
       "mae": 0.04996884692752749,
       "rmse": 0.06460134696069443,
-      "mape": 0.6731967897581019,
+      "mape": 0.6731967897581018,
       "n_observations": 99
     }
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

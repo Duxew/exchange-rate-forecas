@@ -1,16 +1,16 @@
 {
   "currency": "NOK",
-  "n_observations": 104,
-  "overall_mae": 0.07699389913149626,
-  "overall_rmse": 0.09570840124237463,
-  "overall_mape": 1.4906460209142494,
+  "n_observations": 105,
+  "overall_mae": 0.07780590623314225,
+  "overall_rmse": 0.09655872966730568,
+  "overall_mape": 1.5070982017485437,
   "by_horizon": {
     "1-7": {
-      "mae": 0.07731980194915232,
-      "rmse": 0.09601162316457988,
-      "mape": 1.4967669087517488,
-      "n_observations": 102
+      "mae": 0.07814441207395982,
+      "rmse": 0.09687276269114335,
+      "mape": 1.5134791233125584,
+      "n_observations": 103
     }
   },
-  "last_updated": "2026-12-16"
+  "last_updated": "2026-12-17"
 }

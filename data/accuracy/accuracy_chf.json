@@ -1,16 +1,16 @@
 {
   "currency": "CHF",
-  "n_observations": 105,
-  "overall_mae": 0.38244701948377263,
-  "overall_rmse": 0.48086374596383447,
-  "overall_mape": 0.643168937715801,
+  "n_observations": 106,
+  "overall_mae": 0.39190155059688037,
+  "overall_rmse": 0.49712699810010175,
+  "overall_mape": 0.6593599747195001,
   "by_horizon": {
     "1-7": {
-      "mae": 0.387303802942584,
-      "rmse": 0.48512309414944493,
-      "mape": 0.6512628192207446,
-      "n_observations": 103
+      "mae": 0.3968934521207629,
+      "rmse": 0.5015137442076806,
+      "mape": 0.6676873965369673,
+      "n_observations": 104
     }
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-18"
 }

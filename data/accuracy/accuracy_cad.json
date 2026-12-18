@@ -1,16 +1,16 @@
 {
   "currency": "CAD",
-  "n_observations": 105,
-  "overall_mae": 0.28448827024432655,
-  "overall_rmse": 0.3709999525114999,
-  "overall_mape": 0.8190533511447856,
+  "n_observations": 106,
+  "overall_mae": 0.28518480605615265,
+  "overall_rmse": 0.3708823656094183,
+  "overall_mape": 0.8208828655377408,
   "by_horizon": {
     "1-7": {
-      "mae": 0.2889896289384239,
-      "rmse": 0.3744917234114948,
-      "mape": 0.8319375924394514,
-      "n_observations": 103
+      "mae": 0.2896562773745726,
+      "rmse": 0.37433956239924865,
+      "mape": 0.8336784028659762,
+      "n_observations": 104
     }
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-18"
 }

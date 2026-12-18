@@ -1,16 +1,16 @@
 {
   "currency": "GBP",
-  "n_observations": 105,
-  "overall_mae": 0.41565624204459495,
-  "overall_rmse": 0.5316828021040562,
-  "overall_mape": 0.6367979432092278,
+  "n_observations": 106,
+  "overall_mae": 0.42259376493138306,
+  "overall_rmse": 0.5408498878037714,
+  "overall_mape": 0.647413516725175,
   "by_horizon": {
     "1-7": {
-      "mae": 0.4180712947023667,
-      "rmse": 0.5352085028478135,
-      "mape": 0.6403269411543402,
-      "n_observations": 103
+      "mae": 0.4251190098306529,
+      "rmse": 0.5444566547131815,
+      "mape": 0.6511127276422757,
+      "n_observations": 104
     }
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-18"
 }

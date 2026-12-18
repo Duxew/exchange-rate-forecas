@@ -1,16 +1,16 @@
 {
   "currency": "QAR",
-  "n_observations": 105,
-  "overall_mae": 0.008808006726572379,
-  "overall_rmse": 0.011351144165867402,
-  "overall_mape": 0.065242736474098,
+  "n_observations": 106,
+  "overall_mae": 0.008730844805535553,
+  "overall_rmse": 0.01129763925934801,
+  "overall_mape": 0.0646697142556689,
   "by_horizon": {
     "1-7": {
-      "mae": 0.008906772560521652,
-      "rmse": 0.011448870839513188,
-      "mape": 0.06597051283141332,
-      "n_observations": 103
+      "mae": 0.008827177084907682,
+      "rmse": 0.011393862097691247,
+      "mape": 0.06537947310534792,
+      "n_observations": 104
     }
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-18"
 }

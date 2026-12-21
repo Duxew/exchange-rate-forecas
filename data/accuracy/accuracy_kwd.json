@@ -1,16 +1,16 @@
 {
   "currency": "KWD",
-  "n_observations": 106,
-  "overall_mae": 0.17272754045371239,
-  "overall_rmse": 0.2205532693084214,
-  "overall_mape": 0.109559768364804,
+  "n_observations": 107,
+  "overall_mae": 0.17175283180358533,
+  "overall_rmse": 0.2196198946866503,
+  "overall_mape": 0.10892527572124545,
   "by_horizon": {
     "1-7": {
-      "mae": 0.17286849031835333,
-      "rmse": 0.22136519303671154,
-      "mape": 0.1096693757321685,
-      "n_observations": 104
+      "mae": 0.17187387340951302,
+      "rmse": 0.22040975341188945,
+      "mape": 0.1090217536347578,
+      "n_observations": 105
     }
   },
-  "last_updated": "2026-12-20"
+  "last_updated": "2026-12-21"
 }

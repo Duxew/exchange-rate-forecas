@@ -1,16 +1,16 @@
 {
   "currency": "CNY",
-  "n_observations": 107,
-  "overall_mae": 0.010330889319377212,
-  "overall_rmse": 0.01301482057777437,
-  "overall_mape": 0.14193706055319835,
+  "n_observations": 108,
+  "overall_mae": 0.010315645131064595,
+  "overall_rmse": 0.012981352432350188,
+  "overall_mape": 0.1416789104930492,
   "by_horizon": {
     "1-7": {
-      "mae": 0.01041176906521798,
-      "rmse": 0.0131032876606998,
-      "mape": 0.1429989867886808,
-      "n_observations": 105
+      "mae": 0.010395474234240589,
+      "rmse": 0.013068584079987308,
+      "mape": 0.1427259478006469,
+      "n_observations": 106
     }
   },
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }

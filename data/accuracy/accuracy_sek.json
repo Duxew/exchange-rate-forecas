@@ -1,16 +1,16 @@
 {
   "currency": "SEK",
-  "n_observations": 107,
-  "overall_mae": 0.04496436951723282,
-  "overall_rmse": 0.05887121372268955,
-  "overall_mape": 0.9092603930078469,
+  "n_observations": 108,
+  "overall_mae": 0.04508287810451703,
+  "overall_rmse": 0.058861050885741,
+  "overall_mape": 0.9118497611540972,
   "by_horizon": {
     "1-7": {
-      "mae": 0.04540750036518011,
-      "rmse": 0.05935350586624719,
-      "mape": 0.9180715775029654,
-      "n_observations": 105
+      "mae": 0.045524064483847534,
+      "rmse": 0.059338703016996716,
+      "mape": 0.9206266772699456,
+      "n_observations": 106
     }
   },
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }

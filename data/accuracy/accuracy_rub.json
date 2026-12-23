@@ -1,16 +1,16 @@
 {
   "currency": "RUB",
-  "n_observations": 108,
-  "overall_mae": 0.008754248977912557,
-  "overall_rmse": 0.014908189920432975,
-  "overall_mape": 1.4804914977290906,
+  "n_observations": 109,
+  "overall_mae": 0.008711271639418377,
+  "overall_rmse": 0.014844765023403296,
+  "overall_mape": 1.472947933657275,
   "by_horizon": {
     "1-7": {
-      "mae": 0.008905074076066158,
-      "rmse": 0.015047756299298413,
-      "mape": 1.5060334607757027,
-      "n_observations": 106
+      "mae": 0.008859883842477193,
+      "rmse": 0.014982441248108274,
+      "mape": 1.4981101855712682,
+      "n_observations": 107
     }
   },
-  "last_updated": "2026-12-22"
+  "last_updated": "2026-12-23"
 }

@@ -1,8 +1,8 @@
 {
   "model": "arima",
-  "mae": 0.0053587326730348975,
-  "rmse": 0.005922165954865073,
-  "mape": 0.8763092994039221,
+  "mae": 0.008821139167831882,
+  "rmse": 0.009471999354614277,
+  "mape": 1.4415193201016219,
   "test_size": 30,
   "changepoint_range": null,
   "arima_order": [
@@ -11,5 +11,5 @@
     1
   ],
   "alternative_model": "prophet",
-  "alternative_mape": 1.7205975383110033
+  "alternative_mape": 2.1937969467874274
 }

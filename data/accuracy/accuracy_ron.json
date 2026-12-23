@@ -1,16 +1,16 @@
 {
   "currency": "RON",
-  "n_observations": 108,
-  "overall_mae": 0.084749667618563,
-  "overall_rmse": 0.11583317298410023,
-  "overall_mape": 0.8146631579679188,
+  "n_observations": 109,
+  "overall_mae": 0.08407311923894076,
+  "overall_rmse": 0.11530542281275132,
+  "overall_mape": 0.8081773956254099,
   "by_horizon": {
     "1-7": {
-      "mae": 0.08542406501707887,
-      "rmse": 0.11665931099529074,
-      "mape": 0.8209793670291806,
-      "n_observations": 106
+      "mae": 0.08472856809392616,
+      "rmse": 0.11611776905040368,
+      "mape": 0.8143133454927814,
+      "n_observations": 107
     }
   },
-  "last_updated": "2026-12-22"
+  "last_updated": "2026-12-23"
 }

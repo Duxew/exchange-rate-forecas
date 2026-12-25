@@ -1,16 +1,16 @@
 {
   "currency": "AED",
-  "n_observations": 110,
-  "overall_mae": 0.00921935266433109,
-  "overall_rmse": 0.012165953911581397,
-  "overall_mape": 0.06873058527819466,
+  "n_observations": 111,
+  "overall_mae": 0.009141462150231091,
+  "overall_rmse": 0.01211115066297864,
+  "overall_mape": 0.06814850857014919,
   "by_horizon": {
     "1-7": {
-      "mae": 0.009101862961993619,
-      "rmse": 0.011986448616732237,
-      "mape": 0.06788797621782258,
-      "n_observations": 108
+      "mae": 0.009023621151326072,
+      "rmse": 0.011931464668720568,
+      "mape": 0.06730294956155951,
+      "n_observations": 109
     }
   },
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-25"
 }

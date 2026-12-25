@@ -1,16 +1,16 @@
 {
   "currency": "JPY",
-  "n_observations": 110,
-  "overall_mae": 0.31610676214604727,
-  "overall_rmse": 0.4450614707452405,
-  "overall_mape": 1.0273484466204676,
+  "n_observations": 111,
+  "overall_mae": 0.31352922374833514,
+  "overall_rmse": 0.443061303809564,
+  "overall_mape": 1.0189463318943355,
   "by_horizon": {
     "1-7": {
-      "mae": 0.31955307025004553,
-      "rmse": 0.44875748205201366,
-      "mape": 1.0385296623263258,
-      "n_observations": 108
+      "mae": 0.3168966200642653,
+      "rmse": 0.4467034604432752,
+      "mape": 1.0298708003969081,
+      "n_observations": 109
     }
   },
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-25"
 }
